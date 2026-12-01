@@ -16,6 +16,10 @@
     "gbfs_url": "https://download.data.grandlyon.com/files/rdata/lag_leoandgo.disponibilite/gbfs.json"
   },
   {
+    "name": "voi_Lyon",
+    "gbfs_url": "https://api.voiapp.io/gbfs/fr/6bb6b5dc-1cda-4da7-9216-d3023a0bc54a/v2/814/gbfs.json"
+  },
+  {
     "name": "lyon",
     "gbfs_url": "https://api.cyclocity.fr/contracts/lyon/gbfs/v3/gbfs.json"
   }
