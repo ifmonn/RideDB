@@ -22,5 +22,9 @@
   {
     "name": "bruxelles",
     "gbfs_url": "https://api.cyclocity.fr/contracts/bruxelles/gbfs/v3/gbfs.json"
+  },
+  {
+    "name": "voi_Brussels",
+    "gbfs_url": "https://api.voiapp.io/gbfs/be/7a4cb689-a2ee-409d-a5fe-49d2e8d50717/v2/253/gbfs.json"
   }
 ]

@@ -6,5 +6,9 @@
   {
     "name": "hellocycling",
     "gbfs_url": "https://api-public.odpt.org/api/v4/gbfs/hellocycling/gbfs.json"
+  },
+  {
+    "name": "sorago",
+    "gbfs_url": "https://api.sorago.jp/gbfs/gbfs.json"
   }
 ]

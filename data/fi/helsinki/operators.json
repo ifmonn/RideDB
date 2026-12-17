@@ -5,7 +5,7 @@
   },
   {
     "name": "citybikes_helsinki",
-    "gbfs_url": "https://gbfs.theta.fifteen.eu/gbfs/2.2/helsinki/en/gbfs.json"
+    "gbfs_url": "https://gbfs.theta.fifteen.eu/gbfs/3.0/helsinki/en/gbfs.json"
   },
   {
     "name": "donkey_helsinki",
